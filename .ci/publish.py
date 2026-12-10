@@ -10,7 +10,7 @@ import sys
 import tarfile
 import tempfile
 
-REPOSITORY = "corbet-foss/cnumber"
+REPOSITORY = "corbet-libre/cnumber"
 LIMIT = 128 * 1024 * 1024
 
 

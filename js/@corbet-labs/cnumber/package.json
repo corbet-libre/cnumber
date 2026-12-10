@@ -9,7 +9,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/corbet-foss/cnumber.git",
+    "url": "git+https://git.corbet.ch/corbet-libre/cnumber.git",
     "directory": "js/@corbet-labs/cnumber"
   },
   "type": "module",
@@ -56,9 +56,9 @@
   "engines": {
     "node": ">=20"
   },
-  "homepage": "https://github.com/corbet-foss/cnumber#readme",
+  "homepage": "https://git.corbet.ch/corbet-libre/cnumber",
   "bugs": {
-    "url": "https://github.com/corbet-foss/cnumber/issues"
+    "url": "https://git.corbet.ch/corbet-libre/cnumber/issues"
   },
   "keywords": [
     "i18n",

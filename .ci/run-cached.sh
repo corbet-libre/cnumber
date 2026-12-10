@@ -39,13 +39,6 @@ export CI_JOBS="${CI_JOBS:-2}" CARGO_BUILD_JOBS="${CI_JOBS:-2}"
 export RUST_TEST_THREADS="${CI_TEST_THREADS:-2}"
 export UV_PYTHON=python3 UV_PYTHON_DOWNLOADS=never
 export CARGO_NET_GIT_FETCH_WITH_CLI=true
-# Append to any git config the verified runtime already supplies through the environment.
-git_config_base=${GIT_CONFIG_COUNT:-0}
-export GIT_CONFIG_COUNT=$((git_config_base + 2))
-export "GIT_CONFIG_KEY_$((git_config_base + 0))=url.https://git.corbet.ch/corbet-libs/.insteadOf"
-export "GIT_CONFIG_VALUE_$((git_config_base + 0))=https://github.com/corbet-libs/"
-export "GIT_CONFIG_KEY_$((git_config_base + 1))=url.https://git.corbet.ch/corbet-foss/.insteadOf"
-export "GIT_CONFIG_VALUE_$((git_config_base + 1))=https://github.com/corbet-foss/"
 # Bun lockfile v2 (this repo) needs bun >=1.4.0; the nix pin carries 1.3.13
 # (text max v1 per oven-sh/bun source). Exact 1.4.2 from .prototools pin: repo
 # era (bun-types ^1.4.2) + latest 1.4.x stable per oven-sh/bun releases

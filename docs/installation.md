@@ -15,8 +15,8 @@ version is promised.
 
 ## Python and the command line
 
-The pure Python package requires Python 3.10+ and will be published on
-[PyPI](https://pypi.org/project/cnumber/) once 0.1.1 is released. Install it
+The pure Python package requires Python 3.10+ and is published on
+[PyPI](https://pypi.org/project/cnumber/0.1.1/). Install it
 with pip or uv in your Python environment:
 
 ```sh
@@ -46,23 +46,21 @@ For an isolated CLI environment, use `pipx install cnumber==0.1.1` or
 
 The wheel contains no native extensions and is platform independent. Release
 evidence records the Python version and operating system actually exercised.
-Verified wheels and source distributions are attached to the
-[GitHub release](https://github.com/corbet-foss/cnumber/releases/tag/v0.1.1)
-once published.
 
 ## JSR
 
-The JSR package will be
-[`@corbet-labs/cnumber`](https://jsr.io/@corbet-labs/cnumber):
+The JSR package is [`@corbet-labs/cnumber`](https://jsr.io/@corbet-labs/cnumber). The automated
+release route does not upload to JSR yet, so JSR can trail the other registries; use
+the version on its package page:
 
 ```sh
-deno add jsr:@corbet-labs/cnumber@0.1.1
+deno add jsr:@corbet-labs/cnumber
 ```
 
 ## Typst
 
-Download `cnumber-0.1.1-typst.tar.gz` from the matching GitHub release and
-extract its contents into `typst/packages/local/cnumber/0.1.1` under your
+Check out the release tag `v0.1.1` of the source repository and copy `typst.toml`, `README.md`, `LICENSE`, `LICENSES`, `typst` and `tables`
+into `typst/packages/local/cnumber/0.1.1` under your
 [Typst data directory](https://github.com/typst/packages#local-packages):
 
 | System | Data directory |
@@ -75,8 +73,9 @@ extract its contents into `typst/packages/local/cnumber/0.1.1` under your
 #import "@local/cnumber:0.1.1": *
 ```
 
-The archive includes its manifest, tables, source, and licenses. CI compiles
-an example against a fresh installation of the actual archive with Typst 0.15.
+Those files are the package: its manifest, tables, source, and licenses. CI packs them with
+`scripts/package-typst.py` and compiles an example against a fresh installation of that archive with Typst 0.15;
+the archive is not a release file.
 For the Typst web app, upload the extracted files and import the entrypoint
 listed in `typst.toml` by its relative path.
 

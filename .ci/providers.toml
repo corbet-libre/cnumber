@@ -1,9 +1,9 @@
 schema = 1
 
 [github]
-repository = "corbet-foss/cnumber"
+repository = "corbet-libre/cnumber"
 workflow = "ccid.yml"
-workflow_sha256 = "6109d1bb90abca20f9066acb24a5de9b245fa696855c664d88398d7617581dd5"
+workflow_sha256 = "c04a52d8bd1d7ec2e16d1f5ce2a0cb35c379608d96d815167c9bb102bcb12d56"
 checks = ["rust"]
 platform = "linux-x86_64"
 secret_free = true
